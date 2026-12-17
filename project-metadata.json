@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "name": "unlimitedbd-media-performance-benchmark",
+  "title": "UnlimitedBD Media Performance Benchmark",
+  "summary": "Compare repeated like-for-like media job timings, compute median and tail latency and reject benchmark comparisons with unequal workload evidence.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library; separately installed FFmpeg and FFprobe for media mode",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py example.json",
+    "inputs": "Synthetic JSON example schema or trusted local media",
+    "outputs": "Deterministic JSON review evidence (timing benchmark measurements vary); no external side effects.",
+    "limitations": "Local decode microbenchmark with warm-up plus three timed trials and identical output digest. Does not benchmark actual Blender/Resolve projects, GPU throughput or infer visual quality from a hash. Comparison requires independent quality evidence and equivalent workload IDs. Media mode uses only trusted local files up to 512 MiB, installed FFmpeg/FFprobe, and bounded sample windows (generally first 30 seconds; native frames capped at 1800). No video upload or modification. External FFmpeg distribution licenses apply."
+  },
+  "source_files": [
+    "core.py",
+    "tool.py",
+    "example.json",
+    "media_io.py",
+    "fixtures.py"
+  ],
+  "test_files": [
+    "test_core.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "benchmark",
+    "media-performance",
+    "ffmpeg",
+    "performance-testing",
+    "python",
+    "open-source",
+    "unlimitedbd-labs",
+    "automation"
+  ],
+  "hashtags": [
+    "#Benchmark",
+    "#MediaPerformance",
+    "#Ffmpeg",
+    "#PerformanceTesting",
+    "#Python",
+    "#OpenSource",
+    "#UnlimitedbdLabs",
+    "#Automation"
+  ],
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "discovery_text": "Compare repeated like-for-like media job timings, compute median and tail latency and reject benchmark comparisons with unequal workload evidence. Local decode microbenchmark with warm-up plus three timed trials and identical output digest. Does not benchmark actual Blender/Resolve projects, GPU throughput or infer visual quality from a hash. Comparison requires independent quality evidence and equivalent workload IDs.",
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not execution authorization."
+}

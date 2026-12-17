@@ -1,0 +1,9 @@
+# UnlimitedBD Media Performance Benchmark
+
+> Compare repeated like-for-like media job timings, compute median and tail latency and reject benchmark comparisons with unequal workload evidence.
+
+- [README](README.md): usage and limitations.
+- [Metadata](project-metadata.json): discovery and integration contract.
+- [Core](core.py): audit function.
+
+Local decode microbenchmark with warm-up plus three timed trials and identical output digest. Does not benchmark actual Blender/Resolve projects, GPU throughput or infer visual quality from a hash. Comparison requires independent quality evidence and equivalent workload IDs.
